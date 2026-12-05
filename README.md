@@ -222,4 +222,4 @@ Run the code tests: `cd backend && python -m pytest`
 - Request timeouts and error handling.
 - Improved retrieval quality reporting.
 - Docker deployment.
->>>>>>> 20c8c71f095d6bd480628bdaa2ca684f5b7e0888
+
